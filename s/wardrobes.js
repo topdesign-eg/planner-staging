@@ -1,0 +1,27 @@
+/* wardrobes.html — image files (generated from the old bundles) */
+window.TD_IMG=window.TD_IMG||{};
+window.TD_IMG["ph-4c21ab2f"]="TD-184.webp";
+window.TD_IMG["ph-5c3558cf"]="TD-185.webp";
+window.TD_IMG["ph-650acef8"]="TD-186.webp";
+window.TD_IMG["ph-09ae5e2c"]="TD-187.webp";
+window.TD_IMG["ph-e51f8b1f"]="TD-188.webp";
+window.TD_IMG["wardrobe-white"]="TD-189.webp";
+window.TD_IMG["wardrobe-walnut"]="TD-190.webp";
+window.TD_IMG["wardrobe-corner"]="TD-191.webp";
+window.TD_IMG["wardrobe-builtin"]="TD-192.webp";
+window.TD_IMG["wardrobe-sliding"]="TD-193.webp";
+window.TD_IMG["tdgen-wardrobe-01"]="TD-194.webp";
+window.TD_IMG["tdgen-wardrobe-02"]="TD-195.webp";
+window.TD_IMG["tdgen2-wardrobe-01"]="TD-196.webp";
+window.TD_IMG["tdgen2-wardrobe-02"]="TD-197.webp";
+window.TD_IMG["tdgen2-wardrobe-03"]="TD-198.webp";
+window.TD_IMG["tdgen2-wardrobe-04"]="TD-199.webp";
+window.TD_IMG["ph-b6e2e583"]="TD-200.webp";
+window.TD_IMG["gen100-wardrobe-01"]="WR-13.webp";
+window.TD_IMG["gen100-wardrobe-02"]="WR-14.webp";
+window.TD_IMG["gen100-wardrobe-03"]="WR-15.webp";
+window.TD_IMG["gen100-wardrobe-04"]="WR-16.webp";
+window.TD_IMG["gen100-wardrobe-05"]="WR-17.webp";
+window.TD_IMG["gen100-wardrobe-06"]="WR-18.webp";
+window.TD_IMG["gen100-wardrobe-07"]="WR-19.webp";
+window.TD_IMG["gen100-wardrobe-08"]="WR-20.webp";

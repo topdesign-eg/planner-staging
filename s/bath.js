@@ -1,0 +1,26 @@
+/* bath.html — image files (generated from the old bundles) */
+window.TD_IMG=window.TD_IMG||{};
+window.TD_IMG["bath-vanity"]="BH-01.webp";
+window.TD_IMG["bath-floating"]="BH-02.webp";
+window.TD_IMG["bath-double"]="BH-03.webp";
+window.TD_IMG["bath-tower"]="BH-04.webp";
+window.TD_IMG["tdgen2-bath-01"]="BH-05.webp";
+window.TD_IMG["tdgen2-bath-02"]="BH-06.webp";
+window.TD_IMG["tdgen2-bath-03"]="BH-07.webp";
+window.TD_IMG["bath-01"]="BH-08.webp";
+window.TD_IMG["bath-02"]="BH-09.webp";
+window.TD_IMG["bath-03"]="BH-10.webp";
+window.TD_IMG["bath-04"]="BH-11.webp";
+window.TD_IMG["b2-bath-01"]="BH-12.webp";
+window.TD_IMG["b2-bath-02"]="TD-466.webp";
+window.TD_IMG["b2-bath-03"]="TD-467.webp";
+window.TD_IMG["b2-bath-04"]="TD-468.webp";
+window.TD_IMG["b2-bath-05"]="TD-469.webp";
+window.TD_IMG["gen100-bath-01"]="BH-13.webp";
+window.TD_IMG["gen100-bath-02"]="BH-14.webp";
+window.TD_IMG["gen100-bath-03"]="BH-15.webp";
+window.TD_IMG["gen100-bath-04"]="BH-16.webp";
+window.TD_IMG["gen100-bath-05"]="BH-17.webp";
+window.TD_IMG["gen100-bath-06"]="BH-18.webp";
+window.TD_IMG["gen100-bath-07"]="BH-19.webp";
+window.TD_IMG["gen100-bath-08"]="BH-20.webp";

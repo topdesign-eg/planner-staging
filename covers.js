@@ -1,0 +1,1 @@
+window.TD_COVERS={"kitchen":"HD-04.webp","dressing":"HD-05.webp","bedroom":"HD-06.webp","living":"HD-07.webp","dining":"HD-08.webp","corner":"HD-09.webp","tv":"HD-10.webp","wardrobe":"HD-11.webp","desk":"HD-12.webp","tables":"HD-13.webp","kids":"HD-14.webp","library":"HD-15.webp","entry":"HD-16.webp","bath":"HD-17.webp"};
